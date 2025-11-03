@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Styled by Keto – Sree Vardhan</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700|Lato:400,700|Cormorant+Garamond:400,700" rel="stylesheet">
+  <style>
+    :root {
+      --beige: #E7E1D5;
+      --sand: #CBBBA0;
+      --charcoal: #2F2F2F;
+      --cream: #FAF9F6;
+      --olive: #8B9776;
+      --heading: 'Playfair Display', serif;
+      --body: 'Lato', 'Cormorant Garamond', serif;
+    }
+    body {
+      margin: 0;
+      font-family: var(--body);
+      background: var(--cream);
+      color: var(--charcoal);
+    }
+    .hero {
+      background: linear-gradient(rgba(231,225,213, 0.8),rgba(231,225,213,1)), url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 40px;
+    }
+    .hero h1 {
+      font-family: var(--heading);
+      font-size: 2.8em;
+      margin: 0;
+      color: var(--charcoal);
+      letter-spacing: 2px;
+    }
+    .hero .tagline {
+      margin-top: 10px;
+      font-size: 1.2em;
+      color: var(--sand);
+    }
+    .mosaic {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      margin: 32px 0;
+    }
+    .mosaic-img {
+      position: relative;
+      width: 160px;
+      height: 200px;
+      background-size: cover;
+      background-position: center;
+      border-radius: 14px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    .mosaic-img:hover {
+      transform: scale(1.03);
+    }
+    .mosaic-img .overlay {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      background: rgba(203,187,160,0.9);
+      color: var(--cream);
+      font-family: var(--heading);
+      font-size: 1em;
+      padding: 7px 0;
+      text-align: center;
+      transition: background 0.3s;
+    }
+    .cta {
+      background: var(--olive);
+      color: var(--cream);
+      padding: 10px 25px;
+      border: none;
+      border-radius: 25px;
+      font-family: var(--heading);
+      font-size: 1em;
+      margin-top: 28px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .cta:hover { background: var(--charcoal); }
+    .section {
+      max-width: 780px;
+      margin: 60px auto;
+      padding: 0 2vw;
+      background: var(--beige);
+      border-radius: 20px;
+    }
+    .split {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 30px;
+      padding: 38px 10px;
+    }
+    .split img { max-width: 260px; border-radius: 16px; }
+    .split .text { flex: 1 1 300px; }
+    .split h2 { font-family: var(--heading); font-size: 2em; color: var(--charcoal);}
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 24px;
+      margin: 40px 0;
+    }
+    .portfolio-tile {
+      border: 1px solid var(--sand);
+      background: var(--cream);
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: pointer;
+      transition: box-shadow 0.18s;
+      display: flex; flex-direction: column; align-items: stretch;
+    }
+    .portfolio-tile:hover { box-shadow: 0 6px 28px rgba(47,47,47,0.06);}
+    .portfolio-tile img { width: 100%; }
+    .portfolio-tile .title {
+      font-family: var(--heading);
+      text-align: center;
+      padding: 14px 0 6px;
+      color: var(--charcoal);
+      font-size: 1em;
+    }
+    .fine-divider { border-top: 1px solid var(--sand); margin: 24px 0; }
+    .services-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-top: 32px;
+    }
+    .service-card {
+      flex: 1 1 170px;
+      background: var(--cream);
+      border: 1px solid var(--sand);
+      padding: 18px;
+      border-radius: 13px;
+      color: var(--charcoal);
+      font-family: var(--heading);
+    }
+    form { margin:32px auto; max-width: 360px; display: flex; flex-direction: column; gap: 14px;}
+    input, textarea, select {
+      padding: 8px;
+      border-radius: 5px;
+      border: 1px solid var(--sand);
+      background: #fff;
+      font-family: var(--body);
+      font-size: 1em;
+    }
+    .footer {
+      text-align: center;
+      padding: 26px 0;
+      color: var(--sand);
+      background: var(--cream);
+      margin-top: 80px;
+    }
+    .footer a { margin: 0 6px; color: var(--olive); font-size: 1.4em; text-decoration: none;}
+  </style>
+  <!-- Icons -->
+  <script src="https://kit.fontawesome.com/1023d4e89b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HOME PAGE -->
+  <div class="hero">
+    <h1>Sree Vardhan</h1>
+    <div class="tagline">Refined simplicity, curated for every silhouette.</div>
+  </div>
+  <div class="mosaic">
+    <div class="mosaic-img" style="background-image:url('https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80');">
+      <div class="overlay">Red Carpet</div>
+    </div>
+    <div class="mosaic-img" style="background-image:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80');">
+      <div class="overlay">Editorial</div>
+    </div>
+    <div class="mosaic-img" style="background-image:url('https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80');">
+      <div class="overlay">Personal Styling</div>
+    </div>
+  </div>
+  <button class="cta" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">Explore My Work →</button>
+
+  <!-- ABOUT -->
+  <div class="section split">
+    <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=320&q=80" alt="Sree Vardhan">
+    <div class="text">
+      <h2>About</h2>
+      <div>
+        Rooted in a love for texture and authenticity, Sree Vardhan brings a quietly powerful approach to styling. His signature — effortless luxury blended with earthy sophistication — has shaped looks for leading personalities and creative campaigns alike.
+      </div>
+      <button class="cta" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">View Portfolio</button>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO -->
+  <div class="section" id="portfolio">
+    <h2 style="font-family:var(--heading); text-align:center;">Portfolio</h2>
+    <div class="fine-divider"></div>
+    <div class="portfolio-grid">
+      <!-- Example tiles, replace with your own work -->
+      <div class="portfolio-tile" onclick="openModal('Celebrity Styling')">
+        <img src="https://images.unsplash.com/photo-1465101178521-c1a06df1b47b?auto=format&fit=crop&w=400&q=80" alt="Celebrity Styling">
+        <div class="title">Celebrity Styling</div>
+      </div>
+      <div class="portfolio-tile" onclick="openModal('Editorial Shoots')">
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80" alt="Editorial Shoots">
+        <div class="title">Editorial Shoots</div>
+      </div>
+      <div class="portfolio-tile" onclick="openModal('Brand Campaign')">
+        <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=400&q=80" alt="Brand Campaign">
+        <div class="title">Brand Work</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Simple Modal Gallery -->
+  <div id="modal" style="display:none; position:fixed; top:0; left:0;right:0; bottom:0; background:rgba(47,47,47,0.66); z-index:9999; align-items: center; justify-content:center;">
+    <div style="background:var(--beige);padding:28px;border-radius:15px;max-width:420px;text-align:center;position:relative;">
+      <span id="modal-title" style="font-family:var(--heading);font-size:1.6em;color:var(--charcoal);"></span>
+      <br>
+      <img id="modal-img" src="" style="max-width:340px;width:90%;border-radius:12px;margin:18px 0">
+      <br>
+      <button class="cta" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+  <script>
+    function openModal(title){
+      document.getElementById('modal-title').innerText = title;
+      let imgSrc = document.querySelector(`[alt="${title}"]`).src;
+      document.getElementById('modal-img').src = imgSrc;
+      document.getElementById('modal').style.display = "flex";
+    }
+    function closeModal(){
+      document.getElementById('modal').style.display = "none";
+    }
+  </script>
+
+  <!-- SERVICES -->
+  <div class="section">
+    <h2 style="font-family:var(--heading);text-align:center;">Services</h2>
+    <div class="fine-divider"></div>
+    <div style="text-align:center; color:var(--charcoal);font-size:1.06em;margin:15px 0;">
+      Each project begins with understanding the person — their story, rhythm, and presence.<br> My styling process builds from that connection.
+    </div>
+    <div class="services-list">
+      <div class="service-card">Celebrity Styling<br><span style="font-size:0.96em; font-family:var(--body); font-weight:normal;">Red Carpet, Appearances</span></div>
+      <div class="service-card">Personal Styling<br><span style="font-size:0.96em; font-family:var(--body); font-weight:normal;">Wardrobe Edit, Image Building</span></div>
+      <div class="service-card">Editorial & Campaign<br><span style="font-size:0.96em; font-family:var(--body); font-weight:normal;">Shoot Styling, Brand Visuals</span></div>
+    </div>
+    <button class="cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Let’s Collaborate</button>
+  </div>
+
+  <!-- CONTACT / BOOKING -->
+  <div class="section" style="background: var(--cream);" id="contact">
+    <h2 style="font-family:var(--heading);text-align:center;">Contact / Booking</h2>
+    <div class="fine-divider"></div>
+    <form action="https://formspree.io/f/yourformid" method="POST">
+      <input type="text" name="name" placeholder="Name" required>
+      <input type="email" name="_replyto" placeholder="Email" required>
+      <textarea name="message" placeholder="Message" required></textarea>
+      <select name="type">
+        <option value="">Type of Styling (optional)</option>
+        <option value="celebrity">Celebrity Styling</option>
+        <option value="personal">Personal Styling</option>
+        <option value="campaign">Editorial / Campaign</option>
+      </select>
+      <button class="cta" type="submit">Send</button>
+    </form>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <a href="mailto:hello@styledbyketo.com"><i class="fas fa-envelope"></i></a>
+    <a href="https://instagram.com/yourprofile" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a>
+    <div style="font-size:0.8em;margin-top:6px;">© 2025 Styled by Keto</div>
+  </div>
+
+</body>
+</html>
